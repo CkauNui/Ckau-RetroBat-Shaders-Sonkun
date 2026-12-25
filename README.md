@@ -46,7 +46,7 @@ system/shaders/configs/
 2. Распакуйте архив в корень RetroBat: папки `emulators\` и `system\` сольются с существующими.
 3. В RetroBat: **Select → Доп. настройки системы/игры → Набор шейдеров** (*Shader set*) → выберите нужный набор.
 
-Для оригинальных пресетов RetroArch используйте `Vulkan` (или `GLcore`) и «Output dynamic range» = Full (рекомендации Sonkun).
+Для пресетов используйте `Vulkan` (или `GLcore`) и «Output dynamic range» = Full (рекомендации Sonkun).
 
 ## Наборы шейдеров
 

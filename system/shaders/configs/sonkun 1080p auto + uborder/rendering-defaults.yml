@@ -1,0 +1,210 @@
+## SONKUN AUTO (release 12-16-2026, uborder): default (8/16-bit, computers) = composite | 5th/6th gen = S-Video | arcade = RGB | arcade + handhelds = RGB
+## 'shader' = RetroArch cores, 'ares' = standalone ares emulator
+default:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/02-1080p-crt-guest-advanced-hd-slot-mask-u-composite
+  ares: sonkunC/uborder-presets/slot-mask/1080p/02-1080p-crt-guest-advanced-hd-slot-mask-u-composite
+# 5th/6th gen: S-Video
+psx:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/04-1080p-crt-guest-advanced-hd-slot-mask-u-s-video
+psx-jp:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/04-1080p-crt-guest-advanced-hd-slot-mask-u-s-video
+psxh:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/04-1080p-crt-guest-advanced-hd-slot-mask-u-s-video
+ps2:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/04-1080p-crt-guest-advanced-hd-slot-mask-u-s-video
+ps2-jp:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/04-1080p-crt-guest-advanced-hd-slot-mask-u-s-video
+ps2h:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/04-1080p-crt-guest-advanced-hd-slot-mask-u-s-video
+saturn:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/04-1080p-crt-guest-advanced-hd-slot-mask-u-s-video
+saturn-jp:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/04-1080p-crt-guest-advanced-hd-slot-mask-u-s-video
+n64:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/04-1080p-crt-guest-advanced-hd-slot-mask-u-s-video
+  ares: sonkunC/uborder-presets/slot-mask/1080p/04-1080p-crt-guest-advanced-hd-slot-mask-u-s-video
+n64-jp:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/04-1080p-crt-guest-advanced-hd-slot-mask-u-s-video
+  ares: sonkunC/uborder-presets/slot-mask/1080p/04-1080p-crt-guest-advanced-hd-slot-mask-u-s-video
+n64h:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/04-1080p-crt-guest-advanced-hd-slot-mask-u-s-video
+  ares: sonkunC/uborder-presets/slot-mask/1080p/04-1080p-crt-guest-advanced-hd-slot-mask-u-s-video
+n64dd:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/04-1080p-crt-guest-advanced-hd-slot-mask-u-s-video
+  ares: sonkunC/uborder-presets/slot-mask/1080p/04-1080p-crt-guest-advanced-hd-slot-mask-u-s-video
+iqueplayer:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/04-1080p-crt-guest-advanced-hd-slot-mask-u-s-video
+  ares: sonkunC/uborder-presets/slot-mask/1080p/04-1080p-crt-guest-advanced-hd-slot-mask-u-s-video
+dreamcast:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/04-1080p-crt-guest-advanced-hd-slot-mask-u-s-video
+dreamcast-jp:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/04-1080p-crt-guest-advanced-hd-slot-mask-u-s-video
+gamecube:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/04-1080p-crt-guest-advanced-hd-slot-mask-u-s-video
+gamecube-jp:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/04-1080p-crt-guest-advanced-hd-slot-mask-u-s-video
+gamecubeh:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/04-1080p-crt-guest-advanced-hd-slot-mask-u-s-video
+gc-jp:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/04-1080p-crt-guest-advanced-hd-slot-mask-u-s-video
+gch:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/04-1080p-crt-guest-advanced-hd-slot-mask-u-s-video
+3do:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/04-1080p-crt-guest-advanced-hd-slot-mask-u-s-video
+jaguar:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/04-1080p-crt-guest-advanced-hd-slot-mask-u-s-video
+jaguarcd:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/04-1080p-crt-guest-advanced-hd-slot-mask-u-s-video
+pcfx:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/04-1080p-crt-guest-advanced-hd-slot-mask-u-s-video
+amigacd32:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/04-1080p-crt-guest-advanced-hd-slot-mask-u-s-video
+cdi:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/04-1080p-crt-guest-advanced-hd-slot-mask-u-s-video
+supracan:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/04-1080p-crt-guest-advanced-hd-slot-mask-u-s-video
+pippin:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/04-1080p-crt-guest-advanced-hd-slot-mask-u-s-video
+casloopy:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/04-1080p-crt-guest-advanced-hd-slot-mask-u-s-video
+loopy:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/04-1080p-crt-guest-advanced-hd-slot-mask-u-s-video
+hyprscan:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/04-1080p-crt-guest-advanced-hd-slot-mask-u-s-video
+# arcade: RGB
+arcade:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+mame:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+hbmame:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+fbneo:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+cave:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+cave3rd:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+neogeo:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+neogeomvs:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+neogeocd:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+cps1:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+cps2:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+cps3:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+atomiswave:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+naomi:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+naomi2:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+systemsp:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+segastv:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+gaelco:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+neogeo64:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+aleck64:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+  ares: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+igspgm:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+model1:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+model2:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+model3:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+namco10:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+namco11:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+namco12:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+namco22:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+namco23:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+segasystem32:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+zinc:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+konamigx:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+# handhelds: RGB
+gb:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+  ares: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+gb2players:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+gbc:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+  ares: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+gbc2players:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+gba:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+  ares: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+gba2players:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+nds:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+gamegear:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+  ares: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+lynx:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+ngp:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+  ares: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+ngpc:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+  ares: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+wswan:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+  ares: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+wswanc:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+  ares: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+supervision:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+pokemini:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+gamate:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+megaduck:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+gamepock:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+gp32:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+gamecom:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+gmaster:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+gbh:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+  ares: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+gbch:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+  ares: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+gbah:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+  ares: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+ggh:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+  ares: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+pocketchallengev2:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+  ares: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+gamekin3:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+nomad:
+  shader: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb
+  ares: sonkunC/uborder-presets/slot-mask/1080p/05-1080p-crt-guest-advanced-hd-slot-mask-u-rgb

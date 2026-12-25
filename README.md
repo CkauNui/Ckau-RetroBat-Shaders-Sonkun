@@ -1,5 +1,7 @@
 # RetroBat Shaders — Sonkun (standalone)
 
+**Русский** | [English](README.en.md)
+
 Самостоятельная (standalone) адаптация шейдеров **Sonkun CRT Guest Advanced HD** для **RetroBat** с готовыми наборами шейдеров (*shader sets*), которые сами подбирают пресет под каждую систему.
 
 Пак не зависит от обновлений RetroBat и RetroArch: все пресеты лежат в `sonkunC`, а все нужные им шейдеры — в собственной папке `crtC`. Стандартная папка `crt` и остальные шейдеры RetroBat не используются и не затрагиваются.

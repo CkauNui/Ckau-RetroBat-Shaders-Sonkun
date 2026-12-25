@@ -44,8 +44,8 @@ system/shaders/configs/
 
 ## Installation
 
-1. If you installed a previous version, delete `shaders_slang\sonkunC` and `shaders_slang\crtC`.
-2. Extract the archive into the RetroBat root: the `emulators\` and `system\` folders merge with the existing ones.
+1. Extract the archive into the RetroBat root: the `emulators\` and `system\` folders merge with the existing ones.
+2. Restart EmulationStation.
 3. In RetroBat: **Select → Advanced system/game settings → Shader set** → pick a set.
 
 For the presets use `Vulkan` (or `GLcore`) and set "Output dynamic range" to Full (Sonkun's recommendations).
@@ -70,7 +70,7 @@ All sets use the `slot-mask` mask and the `u` region. For systems that run in th
 
 ## `+ uborder` sets
 
-For the `+ uborder` sets you must set in RetroBat: <br/>
+For the `+ uborder` sets you must set the aspect ratio to **Full**: <br/>
 **Select → Advanced system/game settings → Game aspect ratio = Full** <br/>
 otherwise the bezel gets squeezed into an area with the game's own proportions and the picture is cropped. This is Sonkun's requirement from the 12-16-2026 release notes. It is best to turn integer scaling off as well.
 
